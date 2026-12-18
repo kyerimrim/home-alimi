@@ -1,0 +1,12 @@
+{
+  "name": "home-alimi",
+  "description": "임대주택 공고 알림 Plugin 장터",
+  "owner": { "name": "kyerimrim" },
+  "plugins": [
+    {
+      "name": "home-alimi",
+      "source": "./",
+      "description": "LH 청년 임대주택 신규 공고를 수집해 카카오톡 나와의 채팅으로 알려 줍니다."
+    }
+  ]
+}
