@@ -39,7 +39,7 @@ LH가 게시하는 청년 대상 임대주택(청년매입임대, 청년전세�
 
 ## 설치
 ```
-/plugin marketplace add C:\Users\Woori\Desktop\woori\14_claude\home-alimi
+/plugin marketplace add kyerimrim/home-alimi
 /plugin install home-alimi@home-alimi
 /reload-plugins
 ```
